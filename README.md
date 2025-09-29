@@ -1,1 +1,1 @@
-# odin-recipes
+# odin-recipes This project is to practice my HTML and CSS knowledge. It is going to be a basic HTML site, with links to recipes. 
